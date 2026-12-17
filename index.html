@@ -1,80 +1,752 @@
 
-<section>
-<h2>3. Experiment Design and Method</h2>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soccer and Newton's Second Law</title>
 
-<p>
-This investigation examines how changing the net force applied to
-a soccer ball affects its acceleration while keeping its mass constant.
-The experiment uses a physics-based simulation to model the results
-of repeated trials.
-</p>
+<style>
+* {
+  box-sizing: border-box;
+}
 
-<ul>
-<li><b>Object:</b> Soccer ball</li>
-<li><b>Mass:</b> 0.43 kg</li>
-<li><b>Independent variable:</b> Net force (N)</li>
-<li><b>Dependent variable:</b> Acceleration (m/s²)</li>
-<li><b>Controlled variable:</b> Mass of the ball</li>
-</ul>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f7f4;
+  color: #222;
+  line-height: 1.6;
+}
 
-<h3>Procedure</h3>
-<ol>
-<li>Use a soccer ball with a constant mass of 0.43 kg.</li>
-<li>Set a net force value for the investigation.</li>
-<li>Calculate the expected acceleration using Newton's Second Law.</li>
-<li>Repeat the calculation three times for each force level.</li>
-<li>Find the average acceleration for each force.</li>
-<li>Compare the averages to identify the relationship between force and acceleration.</li>
-</ol>
+header {
+  background: #176b3a;
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+}
 
-<p>
-The simulation allows the relationship between force and acceleration
-to be investigated without physically performing the kicks.
-</p>
+header h1 {
+  margin: 0;
+  font-size: 30px;
+}
+
+header p {
+  margin-bottom: 0;
+}
+
+nav {
+  background: #12552e;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-size: 14px;
+}
+
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+section {
+  background: white;
+  margin: 20px 0;
+  padding: 22px;
+  border-radius: 9px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+h2 {
+  color: #176b3a;
+  border-bottom: 2px solid #dce9df;
+  padding-bottom: 7px;
+}
+
+h3 {
+  color: #245d39;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background: #176b3a;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background: #f1f6f2;
+}
+
+.diagram {
+  width: 100%;
+  max-width: 600px;
+  display: block;
+  margin: 15px auto;
+}
+
+.note {
+  background: #eef6ef;
+  border-left: 4px solid #176b3a;
+  padding: 12px;
+  margin: 15px 0;
+}
+
+.formula {
+  background: #f0f2f0;
+  padding: 12px;
+  text-align: center;
+  font-size: 18px;
+  border-radius: 6px;
+  margin: 12px 0;
+}
+
+footer {
+  text-align: center;
+  background: #12552e;
+  color: white;
+  padding: 18px;
+  margin-top: 30px;
+}
+
+svg text {
+  font-family: Arial, sans-serif;
+}
+
+@media(max-width: 600px) {
+  nav a {
+    display: inline-block;
+    margin: 5px;
+  }
+
+  main {
+    padding: 10px;
+  }
+
+  section {
+    padding: 15px;
+  }
+
+  table {
+    font-size: 12px;
+  }
+
+  th, td {
+    padding: 6px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Soccer and Newton's Second Law</h1>
+  <p>Exploring how force affects the acceleration of a soccer ball</p>
+</header>
+
+<nav>
+  <a href="#question">Question</a>
+  <a href="#experiment">Experiment</a>
+  <a href="#data">Data</a>
+  <a href="#physics">Physics</a>
+  <a href="#conclusion">Conclusion</a>
+</nav>
+
+<main>
+
+<section id="question">
+  <h2>1. Driving Question</h2>
+
+  <p>
+    How does increasing the net force applied to a soccer ball affect
+    its acceleration when the mass of the ball stays constant?
+  </p>
+
+  <h3>Why is this important?</h3>
+
+  <p>
+    Soccer players use different amounts of force when passing,
+    shooting, and clearing the ball. Understanding how force affects
+    acceleration helps explain why a harder kick causes the ball to
+    speed up more quickly. This connects a common sport to Newton's
+    Second Law of Motion.
+  </p>
+
+  <div class="note">
+    <strong>Newton's Second Law:</strong>
+    The acceleration of an object depends on its net force and mass.
+    More net force produces more acceleration when mass stays constant.
+  </div>
 </section>
 
-<section>
-<h2>4. Results and Data Interpretation</h2>
 
-<p>
-The following table presents the results of the simulated trials.
-The soccer ball's mass remains constant at 0.43 kg throughout
-the investigation.
-</p>
+<section id="experiment">
+  <h2>2. Experiment Design</h2>
 
-<table>
-<tr>
-<th>Net Force (N)</th>
-<th>Trial 1</th>
-<th>Trial 2</th>
-<th>Trial 3</th>
-<th>Average (m/s²)</th>
-</tr>
-<tr><td>2</td><td>4.60</td><td>4.70</td><td>4.65</td><td>4.65</td></tr>
-<tr><td>4</td><td>9.20</td><td>9.35</td><td>9.35</td><td>9.30</td></tr>
-<tr><td>6</td><td>13.80</td><td>14.00</td><td>14.00</td><td>13.93</td></tr>
-<tr><td>8</td><td>18.50</td><td>18.60</td><td>18.70</td><td>18.60</td></tr>
-<tr><td>10</td><td>23.10</td><td>23.30</td><td>23.40</td><td>23.27</td></tr>
-</table>
+  <p>
+    This investigation uses a physics-based simulation to model how
+    different amounts of net force affect a soccer ball's acceleration.
+    The mass of the ball stays constant while the applied net force
+    changes.
+  </p>
 
-<h3>Data Analysis</h3>
+  <h3>Variables</h3>
 
-<p>
-The results show a positive relationship between net force and
-acceleration. As the net force increases, the acceleration
-increases as well.
-</p>
+  <ul>
+    <li><strong>Independent variable:</strong> Net force applied to the ball (N)</li>
+    <li><strong>Dependent variable:</strong> Acceleration of the ball (m/s²)</li>
+    <li><strong>Controlled variable:</strong> Mass of the soccer ball (0.43 kg)</li>
+  </ul>
 
-<p>
-For example, when the force increases from 2 N to 10 N,
-the average acceleration increases from 4.65 m/s² to 23.27 m/s².
-This demonstrates that acceleration is directly proportional
-to net force when mass remains constant.
-</p>
+  <h3>Materials</h3>
 
-<p>
-The results are consistent with Newton's Second Law:
-F = ma.
-</p>
+  <ul>
+    <li>Soccer ball model</li>
+    <li>Mass value of 0.43 kg</li>
+    <li>Different net force values</li>
+    <li>Calculator</li>
+    <li>Data table</li>
+  </ul>
+
+  <h3>Procedure</h3>
+
+  <ol>
+    <li>Set the soccer ball's mass to 0.43 kg.</li>
+    <li>Choose a net force of 2 N.</li>
+    <li>Calculate the expected acceleration using Newton's Second Law.</li>
+    <li>Repeat the calculation three times with slightly varied simulated trial values.</li>
+    <li>Repeat the process for forces of 4, 6, 8, and 10 N.</li>
+    <li>Calculate the average acceleration for each force.</li>
+    <li>Compare the results using a graph.</li>
+  </ol>
+
+  <p>
+    The simulation allows the relationship between force and acceleration
+    to be investigated without physically performing kicks.
+  </p>
 </section>
+
+
+<section id="data">
+  <h2>3. Data and Results</h2>
+
+  <p>
+    The following table presents the results of the simulated trials.
+    Each force value was repeated three times, and the average
+    acceleration was calculated.
+  </p>
+
+  <p><strong>Constant mass:</strong> 0.43 kg</p>
+
+  <table>
+    <tr>
+      <th>Net Force (N)</th>
+      <th>Trial 1 (m/s²)</th>
+      <th>Trial 2 (m/s²)</th>
+      <th>Trial 3 (m/s²)</th>
+      <th>Average (m/s²)</th>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>4.60</td>
+      <td>4.70</td>
+      <td>4.65</td>
+      <td>4.65</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>9.20</td>
+      <td>9.35</td>
+      <td>9.35</td>
+      <td>9.30</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>13.80</td>
+      <td>14.00</td>
+      <td>14.00</td>
+      <td>13.93</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>18.50</td>
+      <td>18.60</td>
+      <td>18.70</td>
+      <td>18.60</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>23.10</td>
+      <td>23.30</td>
+      <td>23.40</td>
+      <td>23.27</td>
+    </tr>
+  </table>
+
+  <h3>Data Interpretation</h3>
+
+  <p>
+    The data shows that acceleration increases as net force increases.
+    For example, when the force increases from 2 N to 10 N, the
+    average acceleration increases from 4.65 m/s² to 23.27 m/s².
+  </p>
+
+  <p>
+    This is a nearly proportional relationship. Since the mass stays
+    constant, increasing the net force causes the soccer ball to
+    accelerate more.
+  </p>
+</section>
+
+
+<section>
+  <h2>4. Force vs. Acceleration Graph</h2>
+
+  <p>
+    The graph shows the relationship between the net force applied
+    to the soccer ball and its average acceleration.
+  </p>
+
+  <svg viewBox="0 0 650 430" width="100%" role="img"
+       aria-label="Graph showing acceleration increasing almost linearly with net force">
+
+    <line x1="80" y1="340" x2="590" y2="340"
+          stroke="black" stroke-width="2"/>
+    <line x1="80" y1="340" x2="80" y2="40"
+          stroke="black" stroke-width="2"/>
+
+    <g stroke="#ddd" stroke-width="1">
+      <line x1="80" y1="280" x2="590" y2="280"/>
+      <line x1="80" y1="220" x2="590" y2="220"/>
+      <line x1="80" y1="160" x2="590" y2="160"/>
+      <line x1="80" y1="100" x2="590" y2="100"/>
+      <line x1="182" y1="40" x2="182" y2="340"/>
+      <line x1="284" y1="40" x2="284" y2="340"/>
+      <line x1="386" y1="40" x2="386" y2="340"/>
+      <line x1="488" y1="40" x2="488" y2="340"/>
+      <line x1="590" y1="40" x2="590" y2="340"/>
+    </g>
+
+    <g font-size="13" fill="#222" text-anchor="end">
+      <text x="68" y="345">0</text>
+      <text x="68" y="285">5</text>
+      <text x="68" y="225">10</text>
+      <text x="68" y="165">15</text>
+      <text x="68" y="105">20</text>
+      <text x="68" y="45">25</text>
+    </g>
+
+    <g font-size="13" fill="#222" text-anchor="middle">
+      <text x="80" y="360">0</text>
+      <text x="182" y="360">2</text>
+      <text x="284" y="360">4</text>
+      <text x="386" y="360">6</text>
+      <text x="488" y="360">8</text>
+      <text x="590" y="360">10</text>
+    </g>
+
+    <text x="335" y="405" font-size="15" text-anchor="middle">
+      Net Force (N)
+    </text>
+
+    <text x="20" y="190" font-size="15"
+          text-anchor="middle"
+          transform="rotate(-90 20 190)">
+      Acceleration (m/s²)
+    </text>
+
+    <polyline points="182,284 284,228 386,173 488,117 590,61"
+      fill="none" stroke="#176b3a" stroke-width="3"/>
+
+    <g fill="#176b3a">
+      <circle cx="182" cy="284" r="6"/>
+      <circle cx="284" cy="228" r="6"/>
+      <circle cx="386" cy="173" r="6"/>
+      <circle cx="488" cy="117" r="6"/>
+      <circle cx="590" cy="61" r="6"/>
+    </g>
+  </svg>
+
+  <p>
+    The graph has a positive, nearly straight-line trend. This means
+    that as force increases, acceleration also increases.
+  </p>
+
+  <p>
+    The slope represents the change in acceleration divided by the
+    change in force. Based on Newton's Second Law, this slope is
+    approximately the reciprocal of the ball's mass.
+  </p>
+</section>
+
+
+<section id="physics">
+  <h2>5. Newton's Second Law Calculations</h2>
+
+  <p>
+    Newton's Second Law can be written as:
+  </p>
+
+  <div class="formula">
+    F<sub>net</sub> = ma
+  </div>
+
+  <p>
+    To find acceleration, rearrange the equation:
+  </p>
+
+  <div class="formula">
+    a = F<sub>net</sub> / m
+  </div>
+
+  <h3>Example Calculation</h3>
+
+  <p>
+    Using a net force of 6 N and a ball mass of 0.43 kg:
+  </p>
+
+  <div class="formula">
+    a = 6 N / 0.43 kg
+  </div>
+
+  <div class="formula">
+    a = 13.95 m/s²
+  </div>
+
+  <p>
+    This is close to the simulated average of 13.93 m/s². The small
+    difference comes from the variation used in the simulated trials.
+  </p>
+
+  <h3>Deriving the Equation</h3>
+
+  <p>
+    Newton's Second Law states that net force equals mass multiplied
+    by acceleration. Dividing both sides by mass gives:
+  </p>
+
+  <div class="formula">
+    F<sub>net</sub> / m = ma / m
+  </div>
+
+  <div class="formula">
+    a = F<sub>net</sub> / m
+  </div>
+
+  <p>
+    This explains why acceleration increases when force increases
+    while mass remains constant.
+  </p>
+</section>
+
+
+<section>
+  <h2>6. Motion Diagram</h2>
+
+  <p>
+    The diagram represents a soccer ball moving forward after being
+    kicked. The increasing distance between positions represents
+    increasing speed.
+  </p>
+
+  <svg class="diagram" viewBox="0 0 650 210"
+       role="img" aria-label="Motion diagram of a soccer ball accelerating to the right">
+
+    <line x1="35" y1="120" x2="610" y2="120"
+          stroke="#888" stroke-width="2"/>
+
+    <g fill="#176b3a" stroke="#176b3a">
+      <circle cx="70" cy="120" r="9"/>
+      <circle cx="155" cy="120" r="9"/>
+      <circle cx="275" cy="120" r="9"/>
+      <circle cx="425" cy="120" r="9"/>
+      <circle cx="590" cy="120" r="9"/>
+    </g>
+
+    <g stroke="#176b3a" stroke-width="3" fill="none">
+      <path d="M70 80 L115 80 M105 70 L115 80 L105 90"/>
+      <path d="M155 65 L220 65 M210 55 L220 65 L210 75"/>
+      <path d="M275 50 L370 50 M360 40 L370 50 L360 60"/>
+      <path d="M425 35 L550 35 M540 25 L550 35 L540 45"/>
+    </g>
+
+    <g font-size="13" text-anchor="middle" fill="#222">
+      <text x="70" y="150">1</text>
+      <text x="155" y="150">2</text>
+      <text x="275" y="150">3</text>
+      <text x="425" y="150">4</text>
+      <text x="590" y="150">5</text>
+      <text x="320" y="195">Direction of motion →</text>
+    </g>
+  </svg>
+
+  <p>
+    The velocity vectors point to the right and become longer at
+    each position. This indicates that the ball is speeding up.
+    The acceleration is also directed to the right.
+  </p>
+</section>
+
+
+<section>
+  <h2>7. Free-Body Diagram</h2>
+
+  <p>
+    While the ball is in contact with the player's foot and the ground,
+    several forces act on it.
+  </p>
+
+  <svg class="diagram" viewBox="0 0 500 340"
+       role="img" aria-label="Free body diagram showing applied force, friction, gravity, and normal force">
+
+    <circle cx="250" cy="170" r="35"
+            fill="#e5f2e8" stroke="#176b3a" stroke-width="3"/>
+
+    <text x="250" y="175" text-anchor="middle"
+          font-size="14">Ball</text>
+
+    <g stroke-width="3" fill="none">
+      <path d="M250 135 L250 55"
+            stroke="#176b3a"/>
+      <path d="M240 65 L250 55 L260 65"
+            stroke="#176b3a"/>
+
+      <path d="M250 205 L250 285"
+            stroke="#c0392b"/>
+      <path d="M240 275 L250 285 L260 275"
+            stroke="#c0392b"/>
+
+      <path d="M285 170 L390 170"
+            stroke="#176b3a"/>
+      <path d="M380 160 L390 170 L380 180"
+            stroke="#176b3a"/>
+
+      <path d="M215 170 L110 170"
+            stroke="#c0392b"/>
+      <path d="M120 160 L110 170 L120 180"
+            stroke="#c0392b"/>
+    </g>
+
+    <g font-size="14" text-anchor="middle">
+      <text x="300" y="45">Normal Force</text>
+      <text x="300" y="305">Gravity</text>
+      <text x="400" y="150">Applied Force</text>
+      <text x="100" y="150">Friction</text>
+    </g>
+
+    <line x1="90" y1="240" x2="410" y2="240"
+          stroke="#555" stroke-width="2"/>
+    <text x="250" y="260" text-anchor="middle"
+          font-size="12">Ground</text>
+  </svg>
+
+  <ul>
+    <li><strong>Gravity:</strong> Pulls the ball downward.</li>
+    <li><strong>Normal force:</strong> The ground pushes upward on the ball.</li>
+    <li><strong>Applied force:</strong> The player's foot pushes the ball forward.</li>
+    <li><strong>Friction:</strong> Can oppose the ball's motion along the ground.</li>
+  </ul>
+
+  <p>
+    The applied force and friction affect the horizontal net force.
+    Gravity and the normal force act vertically and approximately
+    balance while the ball remains on level ground.
+  </p>
+
+  <div class="note">
+    Once the ball leaves the player's foot, the applied force from
+    the foot is no longer acting on it. Gravity and air resistance
+    continue to affect its motion.
+  </div>
+</section>
+
+
+<section>
+  <h2>8. System, Work, Energy, and Momentum</h2>
+
+  <h3>System and External Forces</h3>
+
+  <p>
+    The system being studied is the soccer ball. The player's foot,
+    ground, and Earth are outside the system. Forces from outside
+    the system can change the ball's motion.
+  </p>
+
+  <h3>Work and Energy</h3>
+
+  <p>
+    Work occurs when a force causes an object to move through a
+    distance in the direction of that force.
+  </p>
+
+  <div class="formula">
+    W = F × d
+  </div>
+
+  <p>
+    For example, if a net force of 6 N acts over a distance of
+    0.12 m:
+  </p>
+
+  <div class="formula">
+    W = 6 × 0.12 = 0.72 J
+  </div>
+
+  <p>
+    The net work done on the ball is 0.72 joules. According to the
+    work-energy theorem, this equals the change in the ball's
+    kinetic energy.
+  </p>
+
+  <h3>Impulse and Momentum</h3>
+
+  <p>
+    Impulse describes how a force acting over time changes an
+    object's momentum.
+  </p>
+
+  <div class="formula">
+    J = F × Δt
+  </div>
+
+  <p>
+    If a 6 N force acts for 0.10 seconds:
+  </p>
+
+  <div class="formula">
+    J = 6 × 0.10 = 0.60 N·s
+  </div>
+
+  <p>
+    Using the impulse-momentum theorem, the change in velocity
+    is approximately:
+  </p>
+
+  <div class="formula">
+    Δv = 0.60 / 0.43 = 1.40 m/s
+  </div>
+
+  <p>
+    A larger impulse produces a larger change in momentum when
+    the ball's mass stays constant.
+  </p>
+
+  <h3>Conservation</h3>
+
+  <p>
+    Momentum is conserved in an isolated system with no net external
+    force. In this soccer example, the ball alone is not an isolated
+    system because the player's foot and other external forces act
+    on it. If the ball and player were considered together, momentum
+    would be conserved more closely during their interaction,
+    assuming outside forces are negligible.
+  </p>
+</section>
+
+
+<section>
+  <h2>9. Other Forces and Sources of Error</h2>
+
+  <p>
+    In a real soccer kick, several factors could affect the ball's
+    acceleration besides the force from the player's foot.
+  </p>
+
+  <ul>
+    <li><strong>Air resistance:</strong> Can slow the ball down as it travels.</li>
+    <li><strong>Friction:</strong> Can affect the ball while it rolls on the ground.</li>
+    <li><strong>Uneven surfaces:</strong> Could change the ball's motion.</li>
+    <li><strong>Different contact times:</strong> A kick may apply force for different amounts of time.</li>
+    <li><strong>Measurement limitations:</strong> Real acceleration measurements may contain small errors.</li>
+  </ul>
+
+  <h3>Possible Improvements</h3>
+
+  <p>
+    A real experiment could be improved by using the same soccer ball,
+    a level surface, and consistent measuring equipment. Repeating
+    trials and averaging the results would also help make the data
+    more reliable.
+  </p>
+</section>
+
+
+<section id="conclusion">
+  <h2>10. Conclusion</h2>
+
+  <p>
+    The investigation supports the idea that increasing the net force
+    applied to a soccer ball increases its acceleration when the mass
+    stays constant. The simulated results show that acceleration
+    increases from an average of 4.65 m/s² at 2 N to 23.27 m/s² at
+    10 N.
+  </p>
+
+  <p>
+    This relationship follows Newton's Second Law, which states that
+    net force equals mass multiplied by acceleration. Since the mass
+    of the soccer ball remained at 0.43 kg, increasing the force
+    caused the acceleration to increase.
+  </p>
+
+  <p>
+    This connects directly to soccer because a player applying more
+    force during a kick can cause the ball to accelerate more.
+    Overall, the investigation demonstrates how Newton's Second Law
+    explains motion in a real-world sport.
+  </p>
+</section>
+
+
+<section>
+  <h2>11. Sources</h2>
+
+  <ul>
+    <li>
+      <a href="https://www.physicsclassroom.com/" target="_blank">
+        The Physics Classroom
+      </a>
+      — Newton's Laws and forces.
+    </li>
+
+    <li>
+      <a href="https://www.khanacademy.org/science/physics" target="_blank">
+        Khan Academy Physics
+      </a>
+      — Newton's Second Law and motion.
+    </li>
+
+    <li>
+      <a href="https://openstax.org/details/books/physics" target="_blank">
+        OpenStax Physics
+      </a>
+      — Forces, work, energy, and momentum.
+    </li>
+  </ul>
+</section>
+
+</main>
+
+<footer>
+  <p>AP Physics 1 Passion Project | Newton's Second Law in Soccer</p>
+</footer>
+
+</body>
+</html>
 
