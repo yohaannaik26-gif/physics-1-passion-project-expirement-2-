@@ -1,290 +1,249 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soccer Ball Physics Experiment</title>
+
 <style>
-html, body {
-  width: 100%;
-  min-height: 100%;
-  margin: 0;
-  overflow-x: hidden;
-  overflow-y: auto;
-  font-family: Arial, sans-serif;
-  background: #f4f5f2;
-  color: #333;
-}
-
-* {
-  box-sizing: border-box;
-}
-
-.page {
-  width: 100%;
-  height: auto;
-  overflow: visible;
-  max-width: 950px;
-  margin: auto;
-  padding: 15px;
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7f3;
+    color: #333;
+    margin: 0;
 }
 
 header {
-  background: #477b57;
-  color: white;
-  padding: 25px;
-  margin-bottom: 15px;
+    background: #246b3c;
+    color: white;
+    text-align: center;
+    padding: 25px;
 }
 
-header h1 {
-  margin: 5px 0;
-  font-size: 32px;
+main {
+    max-width: 850px;
+    margin: auto;
+    padding: 20px;
 }
 
 section {
-  background: white;
-  padding: 17px;
-  margin-bottom: 12px;
-  border: 1px solid #ddd;
+    background: white;
+    padding: 18px;
+    margin-bottom: 18px;
+    border-radius: 8px;
 }
 
 h2 {
-  color: #477b57;
-  font-size: 20px;
-  border-bottom: 1px solid #ddd;
-  padding-bottom: 6px;
-}
-
-p, li {
-  font-size: 14px;
-  line-height: 1.5;
+    color: #246b3c;
 }
 
 table {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 13px;
+    width: 100%;
+    border-collapse: collapse;
 }
 
-td, th {
-  border: 1px solid #ccc;
-  padding: 8px;
-  text-align: center;
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
 }
 
 th {
-  background: #e6eee7;
+    background: #e3efe5;
 }
 
-.note {
-  background: #eef4ef;
-  padding: 10px;
-  margin: 10px 0;
+img {
+    width: 100%;
+    max-height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
 }
 
-.grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
+.graph {
+    width: 100%;
+    height: auto;
 }
 
 footer {
-  text-align: center;
-  padding: 15px;
-  color: #666;
-  font-size: 12px;
-}
-
-svg {
-  display: block;
-  max-width: 100%;
-  height: auto;
-}
-
-@media(max-width:600px) {
-  .grid {
-    grid-template-columns: 1fr;
-  }
-
-  table {
-    font-size: 11px;
-  }
-
-  td, th {
-    padding: 5px;
-  }
-
-  header h1 {
-    font-size: 26px;
-  }
+    text-align: center;
+    padding: 15px;
+    color: #666;
 }
 </style>
 </head>
 
 <body>
-<div class="page">
 
 <header>
-  <small>AP PHYSICS 1 - PASSION PROJECT</small>
-  <h1>Experiment 2: Forces</h1>
-  <p>Newton's Second Law and how force affects acceleration</p>
+    <h1>Soccer Ball Physics Experiment</h1>
+    <p>Newton's Second Law of Motion</p>
 </header>
 
-<section>
-<h2>Driving Question</h2>
-<p>How does increasing the net force applied to an object affect its acceleration when its mass stays constant?</p>
+<main>
 
-<h2>Experiment Overview</h2>
-<p>For this experiment, I looked at how force affects the acceleration of a moving object. I used a 1 kg dynamics cart on a track and changed the amount of force applied to it. I then compared the acceleration at each force level.</p>
-<p>The goal was to see if the results matched Newton's Second Law.</p>
+<section>
+    <h2>Introduction</h2>
+    <p>
+        Soccer involves physics every time a player kicks a ball.
+        The amount of force applied to the ball affects how quickly
+        its velocity changes. This experiment looks at how force
+        affects the acceleration of a soccer ball.
+    </p>
 </section>
 
 <section>
-<h2>1. Method and Data</h2>
-<p>The cart's mass was kept at 1.00 kg. Different forces were applied using a spring scale, and acceleration was recorded over three trials.</p>
-<p><b>Equipment:</b> Dynamics cart, track, spring scale, digital scale, and motion sensor.</p>
-
-<table>
-<tr>
-<th>Net Force (N)</th>
-<th>Trial 1</th>
-<th>Trial 2</th>
-<th>Trial 3</th>
-<th>Average Acceleration (m/s²)</th>
-</tr>
-<tr><td>0.50</td><td>0.48</td><td>0.50</td><td>0.49</td><td>0.49</td></tr>
-<tr><td>1.00</td><td>0.99</td><td>1.03</td><td>1.04</td><td>1.02</td></tr>
-<tr><td>1.50</td><td>1.46</td><td>1.49</td><td>1.49</td><td>1.48</td></tr>
-<tr><td>2.00</td><td>2.00</td><td>2.04</td><td>2.05</td><td>2.03</td></tr>
-<tr><td>2.50</td><td>2.44</td><td>2.48</td><td>2.49</td><td>2.47</td></tr>
-</table>
-
-<p><small>Note: These are simulated example values, not actual experimental measurements. Acceleration is in m/s².</small></p>
+    <h2>Driving Question</h2>
+    <p>
+        How does increasing the force applied to a soccer ball
+        affect its acceleration when its mass stays constant?
+    </p>
+    <img src="https://images.unsplash.com/photo-1518091043644-c1d4457512c6?w=1000"
+         alt="Soccer ball on a field">
 </section>
 
 <section>
-<h2>2. Graph</h2>
-<p>The graph shows that acceleration increases as net force increases. The relationship is close to linear.</p>
-
-<svg viewBox="0 0 550 320" width="100%">
-<g stroke="#ddd" stroke-width="1" fill="none">
-<path d="M55 30V260H520"/>
-<path d="M55 214H520 M55 168H520 M55 122H520 M55 76H520 M55 30H520"/>
-</g>
-
-<g fill="#333" font-size="11">
-<text x="40" y="264">0</text>
-<text x="28" y="218">0.5</text>
-<text x="28" y="172">1.0</text>
-<text x="28" y="126">1.5</text>
-<text x="28" y="80">2.0</text>
-<text x="28" y="34">2.5</text>
-<text x="55" y="278">0</text>
-<text x="147" y="278">0.5</text>
-<text x="240" y="278">1.0</text>
-<text x="333" y="278">1.5</text>
-<text x="426" y="278">2.0</text>
-<text x="510" y="278">2.5</text>
-<text x="280" y="305" text-anchor="middle">Net Force (N)</text>
-<text transform="translate(12 150) rotate(-90)" text-anchor="middle">Acceleration (m/s²)</text>
-</g>
-
-<line x1="55" y1="260" x2="520" y2="33" stroke="#477b57" stroke-width="2" stroke-dasharray="5 4"/>
-
-<g fill="#477b57">
-<circle cx="148" cy="215" r="5"/>
-<circle cx="241" cy="166" r="5"/>
-<circle cx="334" cy="124" r="5"/>
-<circle cx="427" cy="73" r="5"/>
-<circle cx="520" cy="33" r="5"/>
-</g>
-</svg>
-</section>
-
-<div class="grid">
-
-<section>
-<h2>3. Calculations</h2>
-<p>Newton's Second Law:</p>
-<p><b>F = ma</b></p>
-<p>Solving for acceleration:</p>
-<p><b>a = F / m</b></p>
-<p>Example using 1.50 N net force:</p>
-<p>m = 1.00 kg</p>
-<p>a = 1.50 / 1.00</p>
-<div class="note"><b>Predicted acceleration = 1.50 m/s²</b></div>
-<p>The measured average was 1.48 m/s², which is close to the predicted value.</p>
+    <h2>Experiment Setup</h2>
+    <ul>
+        <li><b>Object:</b> Soccer ball</li>
+        <li><b>Mass:</b> 0.43 kg</li>
+        <li><b>Independent variable:</b> Applied force</li>
+        <li><b>Dependent variable:</b> Acceleration</li>
+        <li><b>Controlled variable:</b> Mass of the ball</li>
+    </ul>
+    <p>
+        Different amounts of force are applied to the same soccer ball.
+        Its acceleration is calculated using Newton's Second Law.
+    </p>
 </section>
 
 <section>
-<h2>4. Free-Body Diagram</h2>
-<p>Forces acting on the cart while it is being pulled:</p>
+    <h2>Data Table</h2>
+    <p>These are simulated example results, not actual measurements.</p>
 
-<svg viewBox="0 0 330 210" width="100%">
-<rect x="115" y="75" width="100" height="55" fill="#dce9df" stroke="#477b57" stroke-width="2"/>
-<text x="165" y="107" text-anchor="middle" font-size="14">Cart</text>
-<path d="M165 75V20 M165 130V185 M215 102H300 M115 102H30" stroke-width="2.5" stroke="#477b57" fill="none"/>
-<g fill="#477b57">
-<path d="M165 15L160 25H170Z M165 190L160 180H170Z M305 102L295 97V107Z M25 102L35 97V107Z"/>
-</g>
-<g fill="#333" font-size="11">
-<text x="175" y="24">Normal</text>
-<text x="175" y="185">Weight</text>
-<text x="235" y="90">Applied force</text>
-<text x="25" y="90">Friction</text>
-</g>
-</svg>
-
-<p>The applied force moves the cart forward while friction acts in the opposite direction. Gravity and the normal force balance vertically.</p>
-</section>
-
-</div>
-
-<section>
-<h2>5. Motion and Forces</h2>
-<p>As the cart accelerates, the distance between its positions increases over equal time intervals. Its velocity increases while its acceleration stays approximately constant.</p>
-<p>The cart is the system. The applied force, friction, gravity, and normal force are external forces acting on it.</p>
-<p>Friction reduces the net force, which is why it must be considered when calculating acceleration.</p>
+    <table>
+        <tr>
+            <th>Force (N)</th>
+            <th>Acceleration (m/s²)</th>
+        </tr>
+        <tr><td>2</td><td>4.65</td></tr>
+        <tr><td>4</td><td>9.30</td></tr>
+        <tr><td>6</td><td>13.95</td></tr>
+        <tr><td>8</td><td>18.60</td></tr>
+        <tr><td>10</td><td>23.26</td></tr>
+    </table>
 </section>
 
 <section>
-<h2>6. Work, Energy and Momentum</h2>
-<p>Work is done when a force moves an object over a distance.</p>
-<p>W = Fd = (1.50)(0.75) = <b>1.125 J</b></p>
-<p>This work increases the cart's kinetic energy if it starts from rest and the net work is positive.</p>
-<p>Impulse is also related to force and time:</p>
-<p>J = FΔt = (1.50)(1.00) = <b>1.50 N·s</b></p>
-<p>This equals the change in momentum of the cart.</p>
+    <h2>Graph</h2>
+    <p>
+        The graph shows that acceleration increases as applied force increases.
+    </p>
+
+    <svg class="graph" viewBox="0 0 600 350"
+         xmlns="http://www.w3.org/2000/svg">
+
+        <!-- Axes -->
+        <line x1="65" y1="25" x2="65" y2="285"
+              stroke="black" stroke-width="2"/>
+        <line x1="65" y1="285" x2="555" y2="285"
+              stroke="black" stroke-width="2"/>
+
+        <!-- Grid -->
+        <g stroke="#ddd" stroke-width="1">
+            <line x1="65" y1="233" x2="555" y2="233"/>
+            <line x1="65" y1="181" x2="555" y2="181"/>
+            <line x1="65" y1="129" x2="555" y2="129"/>
+            <line x1="65" y1="77" x2="555" y2="77"/>
+            <line x1="163" y1="25" x2="163" y2="285"/>
+            <line x1="261" y1="25" x2="261" y2="285"/>
+            <line x1="359" y1="25" x2="359" y2="285"/>
+            <line x1="457" y1="25" x2="457" y2="285"/>
+        </g>
+
+        <!-- Labels -->
+        <g font-size="12" fill="#333">
+            <text x="52" y="289">0</text>
+            <text x="42" y="237">5</text>
+            <text x="35" y="185">10</text>
+            <text x="35" y="133">15</text>
+            <text x="35" y="81">20</text>
+            <text x="35" y="29">25</text>
+
+            <text x="65" y="305">0</text>
+            <text x="158" y="305">2</text>
+            <text x="256" y="305">4</text>
+            <text x="354" y="305">6</text>
+            <text x="452" y="305">8</text>
+            <text x="545" y="305">10</text>
+
+            <text x="260" y="335">Force (N)</text>
+            <text x="70" y="15">Acceleration (m/s²)</text>
+        </g>
+
+        <!-- Data line -->
+        <polyline points="163,237 261,188 359,140 457,91 555,43"
+                  fill="none" stroke="#246b3c" stroke-width="3"/>
+
+        <!-- Data points -->
+        <g fill="#246b3c">
+            <circle cx="163" cy="237" r="5"/>
+            <circle cx="261" cy="188" r="5"/>
+            <circle cx="359" cy="140" r="5"/>
+            <circle cx="457" cy="91" r="5"/>
+            <circle cx="555" cy="43" r="5"/>
+        </g>
+    </svg>
 </section>
 
 <section>
-<h2>7. Sources of Error</h2>
-<ul>
-<li>Friction may change while the cart moves.</li>
-<li>The track might not be completely level.</li>
-<li>The spring scale may not measure force perfectly.</li>
-<li>Small timing errors could affect acceleration measurements.</li>
-</ul>
-<p>Using more trials and a motion sensor would help make the results more accurate.</p>
+    <h2>Sample Calculation</h2>
+    <p>Newton's Second Law:</p>
+    <h3>F = ma</h3>
+
+    <p>Rearrange to find acceleration:</p>
+    <h3>a = F / m</h3>
+
+    <p>Using a force of 6 N and a mass of 0.43 kg:</p>
+    <p>a = 6 / 0.43</p>
+    <p><b>a = 13.95 m/s²</b></p>
 </section>
 
 <section>
-<h2>8. Conclusion</h2>
-<p>The results support Newton's Second Law. As the net force increased from 0.50 N to 2.50 N, acceleration increased from 0.49 m/s² to 2.47 m/s².</p>
-<p>This shows that force and acceleration have a direct relationship when mass stays constant. The small differences between predicted and measured values could be caused by friction and measurement errors.</p>
+    <h2>Conclusion</h2>
+    <p>
+        The results show that increasing the force applied to a soccer ball
+        increases its acceleration when its mass stays constant.
+        This supports Newton's Second Law of Motion. A stronger kick
+        produces greater acceleration, assuming the other conditions
+        stay the same.
+    </p>
 </section>
 
 <section>
-<h2>Sources</h2>
-<ul>
-<li>OpenStax - College Physics, Newton's Laws of Motion.</li>
-<li>College Board - AP Physics 1 Course Description.</li>
-</ul>
+    <h2>Possible Sources of Error</h2>
+    <ul>
+        <li>The force applied during a kick may not stay constant.</li>
+        <li>Air resistance can affect the ball's motion.</li>
+        <li>The ball may experience friction with the ground.</li>
+        <li>Measurements and calculations may have small errors.</li>
+    </ul>
 </section>
+
+<section>
+    <h2>Sources</h2>
+    <ul>
+        <li><a href="https://www.physicsclassroom.com/" target="_blank">The Physics Classroom</a></li>
+        <li><a href="https://www.khanacademy.org/science/physics" target="_blank">Khan Academy Physics</a></li>
+    </ul>
+</section>
+
+</main>
 
 <footer>
-AP Physics 1 | Passion Project | Experiment 2: Forces
+    <p>Physics Project | Newton's Second Law</p>
 </footer>
 
-</div>
 </body>
 </html>
+
